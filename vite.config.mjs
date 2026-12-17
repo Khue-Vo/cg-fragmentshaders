@@ -6,6 +6,9 @@ import vue from '@vitejs/plugin-vue'
 // https://vitejs.dev/config/
 export default defineConfig({
   base: '/cg-fragmentshaders/',
+  build: {
+    outDir: 'docs'
+  },
   plugins: [vue()],
   resolve: {
     alias: {
